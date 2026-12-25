@@ -17,7 +17,7 @@
   "dependencies": {
     "@gw1-mcp/gw-mcp": "workspace:*",
     "@hono/mcp": "^0.3.5",
-    "hono": "^4.13.20"
+    "hono": "^4.13.26"
   },
   "devDependencies": {
     "@codspeed/vitest-plugin": "^6.1.1",

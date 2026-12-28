@@ -27,7 +27,7 @@ jobs:
         # anti-recursion rule only mutes GITHUB_TOKEN), and the bot has no
         # ruleset bypass — automation goes through the same door as everyone.
         id: app-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           # Client ID (a string, not the numeric App ID) is the non-deprecated
           # input as of create-github-app-token v3.1; stored as a repo var since
@@ -35,7 +35,7 @@ jobs:
           # (the legacy numeric AUTOMATION_APP_ID secret is no longer referenced).
           client-id: ${{ vars.AUTOMATION_APP_CLIENT_ID }}
           private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5
         id: release
         with:
           token: ${{ steps.app-token.outputs.token }}
